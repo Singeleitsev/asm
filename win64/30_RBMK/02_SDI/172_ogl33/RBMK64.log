@@ -10,7 +10,7 @@ wglCreateContext: OK
 wglMakeCurrent: OK
 GL_VENDOR: NVIDIA Corporation
 GL_RENDERER: NVIDIA GeForce GTX 1650/PCIe/SSE2
-GL_VERSION: 4.6.0 NVIDIA 591.86
+GL_VERSION: 4.6.0 NVIDIA 610.88
 GL_CONTEXT_PROFILE_MASK: 0
 Dummy Window Created and Destroyed
 Started Creating the Main Window
@@ -31,7 +31,7 @@ wglCreateContextAttribsARB: OK
 wglMakeCurrent: OK
 GL_VENDOR: NVIDIA Corporation
 GL_RENDERER: NVIDIA GeForce GTX 1650/PCIe/SSE2
-GL_VERSION: 3.3.0 NVIDIA 591.86
+GL_VERSION: 3.3.0 NVIDIA 610.88
 GL_CONTEXT_PROFILE_MASK: 1
 Loading Vertex Shader Source
 CreateFileA: OK
