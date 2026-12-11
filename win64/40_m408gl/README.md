@@ -3,7 +3,7 @@
 A full-stack Windows OpenGL engines written in **pure assembly**
 
 - **OpenGL 1.1 source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
-- **OpenGL 3.2+ source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
+- **OpenGL 3.2+ source:** [win64/40_m408gl](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">

@@ -1,28 +1,26 @@
-# RBMK64 & RBMK32 OpenGL Engines in Pure MASM
+# OpenGL 1.1 Engine in Pure MASM
 
-RBMK64 and RBMK32 are two Windows OpenGL programs, both written in **pure assembly** using the **Microsoft MASM toolchain**.
+A full-stack Windows OpenGL engine written in **pure assembly**
 
-They are **not a port**. They are two independent implementations of the same design, written in two different assembly dialects, with different ABIs, different toolchains, and different GL pipelines underneath.
-
-- **RBMK32 source:** [win32/05_RBMK](https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/)
-- **RBMK64 source:** [win64/30_RBMK/02_SDI](https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI)
+- **RBMK32 application source:** [win32/05_RBMK](https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/)
+- **m408gl32 application source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/05_RBMK/pix/RBMK_Presario_00.jpg" width="45%" alt="RBMK32 running on a Compaq (year 2000 hardware)">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/05_RBMK/pix/RBMK_Presario_00.jpg" width="45%" alt="RBMK32">
   </a>
-  <a href="https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/30_RBMK/02_SDI/pix/RBMK_820FPS.png" width="45%" alt="RBMK64 running at 820 FPS">
+  <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408/pix/m408_Presario_01.jpg" width="45%" alt="m408gl32">
   </a>
 </p>
 
 <p align="center">
-  <em>Left: RBMK32 on period-correct hardware. Right: RBMK64 rendering at 820 FPS.</em>
+  <em>Left: RBMK32 application. Right: m408gl32 application.</em>
 </p>
 
 ---
 
-## What's the same
+## Features
 
 ### Interface
 - Menu without `.rc` file
@@ -31,16 +29,17 @@ They are **not a port**. They are two independent implementations of the same de
 - Title bar showing runtime FPS
 
 ### Scene
-- Regular grid of RBMK top surface
+- (a) Regular grid of RBMK top surface
+- (b) Retro car parsed from the OBJ file
 - Camera and light settings
 
 ### Controls
-- **Camera move:** Arrow keys, PgUp/PgDn
-- **Object move:** W, S, A, D, Q, E
-- **Camera rotate:** Left mouse button
+- **Camera/Object move:** Arrow keys, PgUp/PgDn
+- **Camera/Object move:** W, S, A, D, Q, E
+- **Camera/Object rotate:** Left mouse button
 - **Camera pan:** Mouse wheel down
 - **Camera dolly:** Mouse scroll
-- **Object rotate:** Right mouse button
+- **Camera/Object rotate:** Right mouse button
 
 ### Other
 - Logging system
@@ -49,18 +48,11 @@ They are **not a port**. They are two independent implementations of the same de
 
 ---
 
-## What's different
+## Specs
 
-### RBMK32
+### OpenGL 1.1 Engine in Pure MASM
 - **32-bit GPRs** only 6 registers available
 - **SIMD:** SSE1
 - **Graphics API:** OpenGL 1.1
 - **Requires:** Pentium III or later
 - **Era:** circa year 2000
-
-### RBMK64
-- **64-bit GPRs** 14 registers available
-- **SIMD:** SSE2
-- **Graphics API:** OpenGL 3.3 with VBO/VAO with GLSL version 330
-- **Requires:** Pentium 4 with EM64T and GeForce 8 Series (for OpenGL 3.3)
-- **Era:** circa year 2010

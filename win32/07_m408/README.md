@@ -3,7 +3,7 @@
 A full-stack Windows OpenGL engines written in **pure assembly**
 
 - **OpenGL 1.1 source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
-- **OpenGL 3.2+ source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
+- **OpenGL 3.2+ source:** [win64/40_m408gl](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">
@@ -49,16 +49,23 @@ A full-stack Windows OpenGL engines written in **pure assembly**
 
 ## What's different
 
-### RBMK32
+### OpenGL 1.1
 - **32-bit GPRs** only 6 registers available
 - **SIMD:** SSE1
 - **Graphics API:** OpenGL 1.1
 - **Requires:** Pentium III or later
 - **Era:** circa year 2000
 
-### RBMK64
+### OpenGL 3.2+
 - **64-bit GPRs** 14 registers available
 - **SIMD:** SSE2
 - **Graphics API:** OpenGL 3.3 with VBO/VAO with GLSL version 330
 - **Requires:** Pentium 4 with EM64T and GeForce 8 Series (for OpenGL 3.3)
 - **Era:** circa year 2010
+
+### Vulkan
+- **64-bit GPRs** 14 registers available
+- **SIMD:** SSE4.2
+- **Graphics API:** Vulkan with GLSL version 450
+- **Requires:** Vulkan-compatible hardware
+- **Era:** circa year 2016

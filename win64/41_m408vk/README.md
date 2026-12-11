@@ -45,7 +45,7 @@ A full-stack Windows Vulkan engine written in **pure assembly**
 ## Specs
 
 - **64-bit GPRs** 14 registers available
-- **SIMD:** SSE2
+- **SIMD:** SSE4.2
 - **Graphics API:** Vulkan with GLSL version 450
 - **Requires:** Vulkan-compatible hardware
 - **Era:** circa year 2016
