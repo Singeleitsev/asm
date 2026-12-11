@@ -10,7 +10,7 @@ A full-stack Windows OpenGL engines written in **pure assembly**
     <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408/pix/m408_Presario_01.jpg" width="45%" alt="Left">
   </a>
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/40_m408gl/02_SDI/pix/m408gl64_FL060.jpeg" width="45%" alt="Right">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/40_m408gl/02_SDI/pix/m408gl64_FL060.jpg" width="45%" alt="Right">
   </a>
 </p>
 
@@ -62,10 +62,3 @@ A full-stack Windows OpenGL engines written in **pure assembly**
 - **Graphics API:** OpenGL 3.3 with VBO/VAO with GLSL version 330
 - **Requires:** Pentium 4 with EM64T and GeForce 8 Series (for OpenGL 3.3)
 - **Era:** circa year 2010
-
-### Vulkan
-- **64-bit GPRs** 14 registers available
-- **SIMD:** SSE4.2
-- **Graphics API:** Vulkan with GLSL version 450
-- **Requires:** Vulkan-compatible hardware
-- **Era:** circa year 2016
