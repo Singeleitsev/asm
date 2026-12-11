@@ -1,15 +1,16 @@
 # OpenGL 1.1 and OpenGL 3.2+ applications in pure MASM
 
-A full-stack Windows OpenGL engine written in **pure assembly**
+A full-stack Windows OpenGL engines written in **pure assembly**
 
-- **OpenGL MASM engine source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
+- **OpenGL 1.1 source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
+- **OpenGL 3.2+ source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">
     <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408/pix/m408_Presario_01.jpg" width="45%" alt="Left">
   </a>
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/40_m408gl/pix/m408gl64_FL060.jpg" width="45%" alt="Right">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/40_m408gl/02_SDI/pix/m408gl64_FL060.jpg" width="45%" alt="Right">
   </a>
 </p>
 

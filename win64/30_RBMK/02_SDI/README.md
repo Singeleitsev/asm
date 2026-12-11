@@ -61,6 +61,6 @@ They are **not a port**. They are two independent implementations of the same de
 ### RBMK64
 - **64-bit GPRs** 14 registers available
 - **SIMD:** SSE2
-- **Graphics API:** OpenGL 3.3 with VBO/VAO and shaders
+- **Graphics API:** OpenGL 3.3 with VBO/VAO with GLSL version 330
 - **Requires:** Pentium 4 with EM64T and GeForce 8 Series (for OpenGL 3.3)
 - **Era:** circa year 2010
