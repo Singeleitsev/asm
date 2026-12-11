@@ -1,1 +1,0 @@
-MAKE.EXE -DDEBUG > P.txt

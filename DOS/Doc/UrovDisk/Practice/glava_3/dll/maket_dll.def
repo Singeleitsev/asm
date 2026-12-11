@@ -1,3 +1,0 @@
-LIBRARY		maket_dll
-DESCRIPTION	'Win32 DLL'
-EXPORTS		WriteCon	@1
