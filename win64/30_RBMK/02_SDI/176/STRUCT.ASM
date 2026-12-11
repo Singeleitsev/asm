@@ -100,7 +100,7 @@ dd 0,0  ;Null-terminator
 
 ;wglCreateContextAttribsARB
 align 10h
-contextAttribs label dword
+contextAttribs LABEL dword
 dd 2091h,3 ;WGL_CONTEXT_MAJOR_VERSION_ARB = 3.x
 dd 2092h,3 ;WGL_CONTEXT_MINOR_VERSION_ARB = x.3
 dd 9126h,1 ;WGL_CONTEXT_PROFILE_MASK_ARB = WGL_CONTEXT_CORE_PROFILE_BIT_ARB

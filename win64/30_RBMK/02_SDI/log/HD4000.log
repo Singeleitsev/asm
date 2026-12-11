@@ -8,10 +8,10 @@ ChoosePixelFormat: OK
 SetPixelFormat: OK
 wglCreateContext: OK
 wglMakeCurrent: OK
-GL_VENDOR: NVIDIA Corporation
-GL_RENDERER: NVIDIA GeForce GTX 1650/PCIe/SSE2
-GL_VERSION: 4.6.0 NVIDIA 610.88
-GL_CONTEXT_PROFILE_MASK: 0
+GL_VENDOR: Intel
+GL_RENDERER: Intel(R) HD Graphics 4000
+GL_VERSION: 4.0.0 - Build 10.18.10.4252
+GL_CONTEXT_PROFILE_MASK: 2
 Dummy Window Created and Destroyed
 Started Creating the Main Window
 RegisterClassExA: OK
@@ -29,9 +29,9 @@ ChoosePixelFormat: OK
 SetPixelFormat: OK
 wglCreateContextAttribsARB: OK
 wglMakeCurrent: OK
-GL_VENDOR: NVIDIA Corporation
-GL_RENDERER: NVIDIA GeForce GTX 1650/PCIe/SSE2
-GL_VERSION: 3.3.0 NVIDIA 610.88
+GL_VENDOR: Intel
+GL_RENDERER: Intel(R) HD Graphics 4000
+GL_VERSION: 3.3.0 - Build 10.18.10.4252
 GL_CONTEXT_PROFILE_MASK: 1
 Loading Vertex Shader Source
 CreateFileA: OK

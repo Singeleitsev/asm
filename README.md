@@ -26,10 +26,10 @@ They are **not a port**. They are two independent implementations of the same de
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/05_RBMK/RBMK_Presario_00.jpg" width="45%" alt="RBMK32 running on a Compaq (year 2000 hardware)">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/05_RBMK/pix/RBMK_Presario_00.jpg" width="45%" alt="RBMK32 running on a Compaq (year 2000 hardware)">
   </a>
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/30_RBMK/02_SDI/820FPS.png" width="45%" alt="RBMK64 running at 820 FPS">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/30_RBMK/02_SDI/pix/RBMK_820FPS.png" width="45%" alt="RBMK64 running at 820 FPS">
   </a>
 </p>
 
