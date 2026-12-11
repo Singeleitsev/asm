@@ -9,7 +9,7 @@ A full-stack Windows Vulkan engine written in **pure assembly**
     <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/41_m408vk/pix/FL_990.jpg" width="45%" alt="Screenshot">
   </a>
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/41_m408vk/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/41_m408vk/pix/RR_10b.jpeg" width="45%" alt="Render">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/41_m408vk/pix/RR_979.jpeg" width="45%" alt="Render">
   </a>
 </p>
 

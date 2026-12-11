@@ -1,4 +1,4 @@
-# RBMK64 & RBMK32 — OpenGL Engines in Pure MASM
+# RBMK64 & RBMK32 OpenGL Engines in Pure MASM
 
 RBMK64 and RBMK32 are two Windows OpenGL programs, both written in **pure assembly** using the **Microsoft MASM toolchain**.
 
