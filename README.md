@@ -22,12 +22,12 @@ RBMK64 and RBMK32 are two Windows OpenGL programs, both written in **pure assemb
 
 They are **not a port**. They are two independent implementations of the same design, written in two different assembly dialects, with different ABIs, different toolchains, and different GL pipelines underneath.
 
-- **OpenGL 1.1 MASM engine source:** [win32/04_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
+- **OpenGL 1.1 MASM engine source:** [win32/04_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/)
 - **OpenGL 3.2+ MASM engine source:** [win64/30_RBMK/02_SDI](https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI)
 
 <p align="center">
-  <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408/pix/m408_Presario_01.jpg" width="45%" alt="m408gl32 application">
+  <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408gl/pix/m408_Presario_01.jpg" width="45%" alt="m408gl32 application">
   </a>
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI">
     <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win64/30_RBMK/02_SDI/pix/RBMK_820FPS.png" width="45%" alt="RBMK64 application">

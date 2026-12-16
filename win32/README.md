@@ -9,8 +9,8 @@ A full-stack Windows OpenGL engine written in **pure assembly**
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/">
     <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/05_RBMK/pix/RBMK_Presario_00.jpg" width="45%" alt="RBMK32">
   </a>
-  <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/">
-    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408/pix/m408_Presario_01.jpg" width="45%" alt="m408gl32">
+  <a href="https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/">
+    <img src="https://raw.githubusercontent.com/Singeleitsev/asm/master/win32/07_m408gl/pix/m408_Presario_01.jpg" width="45%" alt="m408gl32">
   </a>
 </p>
 
