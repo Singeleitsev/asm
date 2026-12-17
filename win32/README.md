@@ -3,7 +3,7 @@
 A full-stack Windows OpenGL engine written in **pure assembly**
 
 - **RBMK32 application source:** [win32/05_RBMK](https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/)
-- **m408gl32 application source:** [win32/07_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408/)
+- **m408gl32 application source:** [win32/07_m408gl](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win32/05_RBMK/">
