@@ -2,7 +2,7 @@
 
 A full-stack Windows Vulkan engine written in **pure assembly**
 
-- **Vulkan MASM engine source:** [win64/40_m408](https://github.com/Singeleitsev/asm/tree/master/win64/41_m408vk/)
+- **Vulkan MASM engine source:** [win64/41_m408vk](https://github.com/Singeleitsev/asm/tree/master/win64/41_m408vk/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/41_m408vk/">

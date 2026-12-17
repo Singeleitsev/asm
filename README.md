@@ -22,7 +22,7 @@ RBMK64 and RBMK32 are two Windows OpenGL programs, both written in **pure assemb
 
 They are **not a port**. They are two independent implementations of the same design, written in two different assembly dialects, with different ABIs, different toolchains, and different GL pipelines underneath.
 
-- **OpenGL 1.1 MASM engine source:** [win32/04_m408](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/)
+- **OpenGL 1.1 MASM engine source:** [win32/04_m408gl](https://github.com/Singeleitsev/asm/tree/master/win32/07_m408gl/)
 - **OpenGL 3.2+ MASM engine source:** [win64/30_RBMK/02_SDI](https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI)
 
 <p align="center">
