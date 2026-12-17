@@ -18,7 +18,7 @@ A full-stack Windows Vulkan engine written in **pure assembly**
 A full-stack Windows OpenGL engine written in **pure assembly**
 
 - **RBMK64 application source:** [win64/30_RBMK/02_SDI](https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI)
-- **m408gl64 application source:** [win64/40_m408gl](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/02_SDI/)
+- **m408gl64 application source:** [win64/40_m408gl](https://github.com/Singeleitsev/asm/tree/master/win64/40_m408gl/)
 
 <p align="center">
   <a href="https://github.com/Singeleitsev/asm/tree/master/win64/30_RBMK/02_SDI">
